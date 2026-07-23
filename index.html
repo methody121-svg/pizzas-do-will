@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzas do Will | As Melhores Pizzas de Brasília</title>
+    <meta name="description" content="Pizzas do Will - As melhores pizzas artesanais de Brasília, DF. Peça pelo WhatsApp com autoatendimento rápido!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAV -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🍕</span>
+                <span class="logo-text">Pizzas<span class="accent">do</span>Will</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#cardapio">Cardápio</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#autoatendimento">Pedir Agora</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <a href="https://wa.me/5561984121464?text=Olá! Quero fazer um pedido! 🍕" class="btn-whatsapp-nav" target="_blank">
+                <i class="fab fa-whatsapp"></i> Pedir Agora
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-particles" id="particles"></div>
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-fire"></i> As #1 Pizzas de Brasília
+            </div>
+            <h1>
+                <span class="hero-line1">Pizzas do</span>
+                <span class="hero-line2">Will</span>
+            </h1>
+            <p class="hero-subtitle">Massa artesanal fermentada por 72 horas, ingredientes selecionados e todo o amor de Brasília em cada fatia.</p>
+            <div class="hero-cta">
+                <a href="#autoatendimento" class="btn btn-primary btn-lg">
+                    <i class="fas fa-utensils"></i> Fazer Pedido Online
+                </a>
+                <a href="#cardapio" class="btn btn-outline btn-lg">
+                    <i class="fas fa-book-open"></i> Ver Cardápio
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">15</span>
+                    <span class="stat-label">Sabores</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">72h</span>
+                    <span class="stat-label">Fermentação</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">🚚</span>
+                    <span class="stat-label">Delivery</span>
+                </div>
+            </div>
+        </div>
+        <a href="#cardapio" class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- FEATURES STRIP -->
+    <section class="features-strip">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                    <div>
+                        <strong>Entrega Rápida</strong>
+                        <span>30-45 minutos</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-fire-flame-curved"></i></div>
+                    <div>
+                        <strong>Forno a Lenha</strong>
+                        <span>Sabor autêntico</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <div>
+                        <strong>Ingredientes Frescos</strong>
+                        <span>Qualidade diária</span>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon"><i class="fab fa-whatsapp"></i></div>
+                    <div>
+                        <strong>Autoatendimento</strong>
+                        <span>Pedido pelo site</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section id="cardapio" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nosso Cardápio</span>
+                <h2>Escolha o seu <span class="accent">Sabor</span></h2>
+                <p>15 sabores irresistíveis que conquistaram Brasília. Clique para adicionar ao pedido!</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-border-all"></i> Todos
+                </button>
+                <button class="filter-btn" data-filter="tradicionais">
+                    <i class="fas fa-star"></i> Tradicionais
+                </button>
+                <button class="filter-btn" data-filter="especiais">
+                    <i class="fas fa-gem"></i> Especiais
+                </button>
+                <button class="filter-btn" data-filter="doces">
+                    <i class="fas fa-heart"></i> Doces
+                </button>
+            </div>
+
+            <!-- PIZZAS GRID -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Pizzas will be injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- AUTOATENDIMENTO -->
+    <section id="autoatendimento" class="order-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Autoatendimento</span>
+                <h2>Monte seu <span class="accent">Pedido</span></h2>
+                <p>Selecione seus sabores favoritos e envie direto pelo WhatsApp. Sem complicação!</p>
+            </div>
+
+            <div class="order-layout">
+                <!-- ORDER BUILDER -->
+                <div class="order-builder">
+                    <div class="order-step">
+                        <div class="step-number">1</div>
+                        <h3>Escolha o Tamanho</h3>
+                    </div>
+                    <div class="size-selector">
+                        <label class="size-option">
+                            <input type="radio" name="size" value="Média (6 fatias)" data-price="35">
+                            <div class="size-card">
+                                <div class="size-emoji">🍕</div>
+                                <div class="size-name">Média</div>
+                                <div class="size-info">6 fatias</div>
+                                <div class="size-price">R$ 35,00</div>
+                            </div>
+                        </label>
+                        <label class="size-option">
+                            <input type="radio" name="size" value="Grande (8 fatias)" data-price="45" checked>
+                            <div class="size-card popular">
+                                <span class="popular-badge">Mais Pedida</span>
+                                <div class="size-emoji">🍕🍕</div>
+                                <div class="size-name">Grande</div>
+                                <div class="size-info">8 fatias</div>
+                                <div class="size-price">R$ 45,00</div>
+                            </div>
+                        </label>
+                        <label class="size-option">
+                            <input type="radio" name="size" value="Gigante (12 fatias)" data-price="58">
+                            <div class="size-card">
+                                <div class="size-emoji">🍕🍕🍕</div>
+                                <div class="size-name">Gigante</div>
+                                <div class="size-info">12 fatias</div>
+                                <div class="size-price">R$ 58,00</div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div class="order-step">
+                        <div class="step-number">2</div>
+                        <h3>Selecione os Sabores</h3>
+                    </div>
+                    <p class="hint-text">Clique nos sabores no cardápio acima ou selecione aqui:</p>
+                    <div class="quick-select" id="quickSelect">
+                        <!-- Quick select buttons injected by JS -->
+                    </div>
+
+                    <div class="order-step">
+                        <div class="step-number">3</div>
+                        <h3>Extras</h3>
+                    </div>
+                    <div class="extras-grid">
+                        <label class="extra-option">
+                            <input type="checkbox" name="extra" value="Borda recheada de catupiry" data-price="8">
+                            <div class="extra-card">
+                                <span class="extra-icon">🧀</span>
+                                <span class="extra-name">Borda Catupiry</span>
+                                <span class="extra-price">+R$ 8</span>
+                            </div>
+                        </label>
+                        <label class="extra-option">
+                            <input type="checkbox" name="extra" value="Borda recheada de cheddar" data-price="8">
+                            <div class="extra-card">
+                                <span class="extra-icon">🧀</span>
+                                <span class="extra-name">Borda Cheddar</span>
+                                <span class="extra-price">+R$ 8</span>
+                            </div>
+                        </label>
+                        <label class="extra-option">
+                            <input type="checkbox" name="extra" value="Borda recheada de chocolate" data-price="10">
+                            <div class="extra-card">
+                                <span class="extra-icon">🍫</span>
+                                <span class="extra-name">Borda Chocolate</span>
+                                <span class="extra-price">+R$ 10</span>
+                            </div>
+                        </label>
+                        <label class="extra-option">
+                            <input type="checkbox" name="extra" value="Refrigerante 2L" data-price="12">
+                            <div class="extra-card">
+                                <span class="extra-icon">🥤</span>
+                                <span class="extra-name">Refri 2L</span>
+                                <span class="extra-price">+R$ 12</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- ORDER SUMMARY -->
+                <div class="order-summary" id="orderSummary">
+                    <div class="summary-header">
+                        <h3><i class="fas fa-receipt"></i> Seu Pedido</h3>
+                    </div>
+                    <div class="summary-body" id="summaryBody">
+                        <div class="summary-empty">
+                            <i class="fas fa-pizza-slice"></i>
+                            <p>Nenhum sabor selecionado ainda.</p>
+                            <p>Clique nos sabores para adicionar!</p>
+                        </div>
+                    </div>
+                    <div class="summary-total">
+                        <div class="total-row">
+                            <span>Pizzas:</span>
+                            <span id="subtotalPizzas">R$ 0,00</span>
+                        </div>
+                        <div class="total-row">
+                            <span>Extras:</span>
+                            <span id="subtotalExtras">R$ 0,00</span>
+                        </div>
+                        <div class="total-row total-final">
+                            <span>Total:</span>
+                            <span id="totalPrice">R$ 0,00</span>
+                        </div>
+                    </div>
+
+                    <div class="customer-info">
+                        <div class="form-group">
+                            <label><i class="fas fa-user"></i> Seu Nome</label>
+                            <input type="text" id="customerName" placeholder="Como devemos te chamar?">
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-map-marker-alt"></i> Endereço de Entrega</label>
+                            <textarea id="customerAddress" placeholder="Rua, número, complemento, bairro..." rows="2"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-credit-card"></i> Forma de Pagamento</label>
+                            <select id="paymentMethod">
+                                <option value="">Selecione...</option>
+                                <option value="💰 Dinheiro">💰 Dinheiro</option>
+                                <option value="💳 Cartão de Crédito">💳 Cartão de Crédito</option>
+                                <option value="💳 Cartão de Débito">💳 Cartão de Débito</option>
+                                <option value="📱 PIX">📱 PIX</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label><i class="fas fa-comment"></i> Observações</label>
+                            <textarea id="customerNotes" placeholder="Sem cebola, bem assada, etc..." rows="2"></textarea>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-whatsapp btn-full" id="sendOrder" disabled>
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Enviar Pedido pelo WhatsApp</span>
+                    </button>
+                    <p class="whatsapp-hint">
+                        <i class="fas fa-lock"></i> Seu pedido será enviado diretamente para nosso WhatsApp
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-placeholder">
+                            <i class="fas fa-pizza-slice"></i>
+                            <span>Pizzas do Will</span>
+                        </div>
+                    </div>
+                    <div class="about-badge">
+                        <span class="badge-number">72h</span>
+                        <span class="badge-text">Fermentação Natural</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">Nossa História</span>
+                    <h2>A paixão por pizza <span class="accent">nasceu em Brasília</span></h2>
+                    <p>O <strong>Pizzas do Will</strong> nasceu do sonho de levar pizzas artesanais de qualidade para cada canto de Brasília. Cada massa é preparada com fermentação natural de 72 horas, garantindo aquele sabor e textura incomparáveis.</p>
+                    <p>Nosso compromisso é com a <strong>qualidade dos ingredientes</strong>, o <strong>atendimento humanizado</strong> e a <strong>entrega rápida</strong> para que você aproveite cada momento com quem ama.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Massa artesanal com fermentação natural</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Molho de tomate caseiro</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Queijo de primeira qualidade</span>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Forno a lenha profissional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Depoimentos</span>
+                <h2>O que nossos <span class="accent">clientes</span> dizem</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Melhor pizza de Brasília! Massa perfeita, recheio generoso. A de calabresa é viciante!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div>
+                            <strong>Maria S.</strong>
+                            <span>Águas Claras</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Pedi pelo WhatsApp e chegou super rápido. A borda de catupiry é sensacional. Recomendo!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div>
+                            <strong>Rafael M.</strong>
+                            <span>Taguatinga</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p>"O autoatendimento pelo site é prático demais! Fiz meu pedido em 2 minutos. Show!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div>
+                            <strong>Ana L.</strong>
+                            <span>Asa Sul</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Fale Conosco</span>
+                <h2>Entre em <span class="accent">Contato</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                    <h3>WhatsApp</h3>
+                    <p>(61) 99999-9999</p>
+                    <a href="https://wa.me/5561984121464" target="_blank" class="btn btn-sm btn-outline">Enviar Mensagem</a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <h3>Endereço</h3>
+                    <p>Brasília, DF<br>Entregamos em toda a cidade</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Horário</h3>
+                    <p>Ter a Dom: 18h - 23h<br>Segunda: Fechado</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+                    <h3>Instagram</h3>
+                    <p>@pizzasdowill</p>
+                    <a href="https://instagram.com/pizzasdowill" target="_blank" class="btn btn-sm btn-outline">Seguir</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo">
+                        <span class="logo-icon">🍕</span>
+                        <span class="logo-text">Pizzas<span class="accent">do</span>Will</span>
+                    </span>
+                    <p>As melhores pizzas artesanais de Brasília. Feitas com amor, entregues com carinho.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegação</h4>
+                    <a href="#inicio">Início</a>
+                    <a href="#cardapio">Cardápio</a>
+                    <a href="#autoatendimento">Pedir Agora</a>
+                    <a href="#sobre">Sobre</a>
+                </div>
+                <div class="footer-social">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="https://wa.me/5561984121464" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://instagram.com/pizzasdowill" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Pizzas do Will. Todos os direitos reservados. Feito com 🍕 em Brasília.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/5561984121464?text=Olá! Quero fazer um pedido! 🍕" class="floating-whatsapp" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Fale conosco!</span>
+    </a>
+
+    <!-- MODAL DETALHES PIZZA -->
+    <div class="pizza-modal" id="pizzaModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMsg"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
